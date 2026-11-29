@@ -6,8 +6,8 @@
 'use strict';
 
 const PORTFOLIO_CONFIG = Object.freeze({
-  resumePath: 'MY_Resume.pdf',
-  resumeFileName: 'MY_Resume.pdf',
+  resumePath: 'Samarth_Sharma_Resume.pdf',
+  resumeFileName: 'Samarth_Sharma_Resume.pdf',
   formSubmitEmail: 'samugsharma1111@gmail.com'
 });
 
