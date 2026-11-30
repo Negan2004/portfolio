@@ -1,859 +1,464 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Samarth Sharma — Learning, Building, Growing</title>
-  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet" />
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f2eee7">
+  <meta name="description"
+    content="Samarth Sharma — Java developer in training and MCA student building useful web applications.">
+  <title>Samarth Sharma — Developer & Builder</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link
-    href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Source+Sans+3:wght@300;400;500;600&family=Source+Code+Pro:wght@400;500&display=swap"
-    rel="stylesheet" />
-  <link rel="stylesheet" href="style.css" />
+    href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap"
+    rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
-
-  <!-- ══════════════════════════════════
-       MASTHEAD / HEADER
-  ══════════════════════════════════ -->
-  <header class="site-masthead">
-    <div class="masthead-top">
-      <div class="masthead-date" id="mastheadDate"></div>
-      <div class="masthead-tagline">A student's log of learning, building &amp; growing</div>
-    </div>
-    <div class="masthead-main">
-      <div class="masthead-inner">
-        <h1 class="masthead-name">Samarth Sharma</h1>
-        <p class="masthead-sub">Java Developer in Training &nbsp;·&nbsp; MCA Student &nbsp;·&nbsp; Mumbai, India</p>
-      </div>
-    </div>
-    <nav class="masthead-nav" id="mainNav">
-      <div class="nav-inner">
-        <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">
-          <i class="bi bi-list"></i>
-        </button>
-        <ul class="nav-links" id="navLinks">
-          <li><a href="#about">About</a></li>
-          <li><a href="#education">Education</a></li>
-          <li><a href="#projects">Projects</a></li>
-          <li><a href="#skills">Skills</a></li>
-          <li><a href="#certificates">Certificates</a></li>
-          <li><a href="#contact" class="nav-cta">Say Hello</a></li>
-        </ul>
-      </div>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="topbar" id="top">
+    <a class="brand" href="#top" aria-label="Samarth Sharma home"><span class="brand-mark">SS</span><span>Samarth
+        Sharma<span class="brand-period">.</span></span></a>
+    <button class="menu-toggle" id="navToggle" aria-expanded="false" aria-controls="navLinks"
+      aria-label="Open navigation"><span></span><span></span></button>
+    <nav class="navigation" aria-label="Main navigation">
+      <ul id="navLinks">
+        <li><a href="#about">About</a></li>
+        <li><a href="#education">Journey</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#certificates">Recognition</a></li>
+        <li><a class="nav-contact" href="#contact">Let’s talk <i class="bi bi-arrow-up-right"></i></a></li>
+      </ul>
     </nav>
   </header>
 
-  <main class="site-main">
+  <main id="main">
+    <section class="hero section-shell" id="hero">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="live-dot"></span> MCA STUDENT <span class="eyebrow-divider">/</span> OPEN TO
+          WORK <span class="eyebrow-divider">/</span> MUMBAI, INDIA</p>
+        <h1>Building things<br>that <em>make sense.</em></h1>
+        <p class="hero-description">Hi, I’m Samarth — a Java developer in training, currently pursuing my MCA and
+          building practical web applications with a focus on backend development and thoughtful problem-solving.</p>
+        <div class="hero-buttons"><a class="button button-dark" href="#projects">Explore my work <i
+              class="bi bi-arrow-down-right"></i></a><a class="text-link" href="#contact">Get in touch <i
+              class="bi bi-arrow-up-right"></i></a></div>
+        <div class="hero-bottomline"><span>JAVA · SPRING BOOT · WEB DEVELOPMENT</span><span class="hero-index">PORTFOLIO
+            / 2026</span></div>
+      </div>
+      <div class="hero-visual">
+        <div class="portrait-backdrop"></div>
+        <div class="portrait-frame"><img src="images/samarth.jpeg" alt="Samarth Sharma" fetchpriority="high"></div>
+        <div class="portrait-note"><span class="note-line"></span><span>Learning by building<br>and improving every
+            day.</span></div>
+        <div class="portrait-stamp">DEVELOPER<br>IN PROGRESS<span>↗</span></div>
+        <div class="hero-vertical">PERSONAL PORTFOLIO — 01</div>
+      </div>
+      <div class="hero-index-mobile">PORTFOLIO / 2026 · MUMBAI, INDIA</div>
+    </section>
 
-    <!-- ══════════════════════════════════
-         HERO / BYLINE SECTION
-    ══════════════════════════════════ -->
-    <section id="hero" class="hero-section">
-      <div class="container-blog">
-        <div class="hero-grid">
+    <div class="ticker" aria-label="Areas of interest">
+      <div class="ticker-track"><span>BACKEND DEVELOPMENT</span><b>✳</b><span>DATABASE-DRIVEN
+          APPS</span><b>✳</b><span>JAVA & SPRING BOOT</span><b>✳</b><span>CONTINUOUS
+          LEARNING</span><b>✳</b><span>BACKEND DEVELOPMENT</span><b>✳</b><span>DATABASE-DRIVEN
+          APPS</span><b>✳</b><span>JAVA & SPRING BOOT</span><b>✳</b><span>CONTINUOUS LEARNING</span><b>✳</b></div>
+    </div>
 
-          <!-- Left: Intro text -->
-          <div class="hero-intro fade-in">
-            <div class="issue-label">Issue No. 1 &nbsp;·&nbsp; Entry-Level &nbsp;·&nbsp; Open to Work</div>
-            <h2 class="hero-headline">
-              Hi — I'm Samarth.<br />
-              <span id="typingText"></span><span class="cursor-blink">|</span>
-            </h2>
-            <div class="hero-actions">
-              <a href="#projects" class="btn-blog btn-filled">Read My Work</a>
-              <a href="#contact" class="btn-blog btn-outline">Get in Touch</a>
-            </div>
-            <div class="hero-stats">
-              <div class="stat-pill"><strong><span class="stat-num" data-target="3">0</span>+</strong> Projects</div>
-              <div class="stat-pill"><strong><span class="stat-num" data-target="3">0</span>+</strong> Certificates
-              </div>
-              <div class="stat-pill"><strong><span class="stat-num" data-target="6">0</span>mo</strong> Training</div>
-              <div class="stat-pill"><strong><span class="stat-num" data-target="10">0</span>+</strong> Skills</div>
-            </div>
+    <section class="section-shell about-section" id="about">
+      <div class="section-rail"><span>01</span><span>THE PERSON</span></div>
+      <div class="section-content about-layout">
+        <div class="section-heading">
+          <p class="eyebrow">A LITTLE ABOUT ME</p>
+          <h2>Curiosity, turned<br><em>into working code.</em></h2>
+        </div>
+        <div class="about-copy">
+          <p class="lead">I am a fresher Java Full Stack Developer currently pursuing Master of Computer Applications
+            (MCA), with foundational knowledge in backend development and database-driven web applications.</p>
+          <p>I have built academic and personal projects using Java, JSP, Servlets, MySQL, PHP, HTML, CSS, and
+            Bootstrap, implementing features such as authentication systems, CRUD operations, and REST API integration.
+            I’m passionate about learning modern software development practices, writing clean and maintainable code,
+            and continuously improving my technical skills.</p>
+          <p>I am actively seeking an entry-level opportunity where I can contribute, learn from experienced developers,
+            and grow into a professional software engineer.</p>
+          <ul class="principles">
+            <li><span>01</span> Java & Spring Boot backend foundations</li>
+            <li><span>02</span> CRUD, REST API integration & authentication</li>
+            <li><span>03</span> Database-driven applications with MySQL</li>
+            <li><span>04</span> Clean code and continuous learning</li>
+          </ul>
+          <div class="about-facts">
+            <div><span>EXPERIENCE</span><strong>6 months</strong><small>Training / internship history</small></div>
+            <div><span>EDUCATION</span><strong>BCA + MCA</strong><small>Postgraduate study ongoing</small></div>
+            <div><span>AVAILABILITY</span><strong>Open to work</strong><small>Entry-level opportunities</small></div>
           </div>
-
-          <!-- Right: Photo + chips -->
-          <div class="hero-photo-wrap fade-in delay-1">
-            <div class="photo-frame">
-              <img src="images/samarth.jpeg" alt="Samarth Sharma" class="hero-photo" loading="lazy" />
-            </div>
-            <div class="photo-caption">
-              <i class="bi bi-geo-alt"></i> Mumbai, Maharashtra
-            </div>
-            <div class="status-chips">
-              <span class="chip chip-saffron"><i class="bi bi-mortarboard"></i> MCA Student</span>
-              <span class="chip chip-green"><i class="bi bi-code-slash"></i> Java Full Stack</span>
-              <span class="chip chip-indigo"><i class="bi bi-briefcase"></i> Open to Work</span>
-            </div>
-          </div>
-
+          <div class="resume-actions"><a class="button button-outline" href="Samarth_Sharma_Resume.pdf" target="_blank"
+              rel="noopener" data-resume-link="view"><i class="bi bi-file-earmark-text"></i> View resume</a><a
+              class="text-link" href="Samarth_Sharma_Resume.pdf" data-resume-link="download">Download PDF <i
+                class="bi bi-download"></i></a></div>
         </div>
       </div>
     </section>
 
-    <!-- SECTION DIVIDER -->
-    <div class="section-rule"><span>✦</span></div>
-
-    <!-- ══════════════════════════════════
-         ABOUT SECTION
-    ══════════════════════════════════ -->
-    <section id="about" class="blog-section">
-      <div class="container-blog">
-        <div class="two-col-layout">
-
-          <!-- Main column -->
-          <div class="col-main fade-in">
-            <div class="section-heading">
-              <span class="section-kicker">About Me</span>
-              <h2 class="section-title">Fresher Java Full Stack Developer</h2>
-              <div class="heading-rule"></div>
-            </div>
-
-            <div class="prose-block">
-              <p>I am a fresher Java Full Stack Developer currently pursuing Master of Computer Applications (MCA), with
-                strong foundational knowledge in backend development and database-driven web applications.</p>
-              <p>I have built real-world academic and personal projects using Java, JSP, Servlets, MySQL, PHP, HTML,
-                CSS, and Bootstrap, where I implemented features such as authentication systems, CRUD operations, and
-                REST API integration. I am passionate about learning modern software development practices, writing
-                clean and maintainable code, and continuously improving my technical skills.</p>
-              <p>I am actively seeking an entry-level opportunity where I can contribute, learn from experienced
-                developers, and grow into a professional software engineer.</p>
-            </div>
-
-            <ul class="checklist">
-              <li><i class="bi bi-check2"></i> Strong backend development with Java &amp; Spring Boot</li>
-              <li><i class="bi bi-check2"></i> CRUD operations, REST API integration &amp; authentication</li>
-              <li><i class="bi bi-check2"></i> Database-driven web apps with MySQL</li>
-              <li><i class="bi bi-check2"></i> Clean, maintainable code &amp; continuous learner</li>
-            </ul>
+    <section class="journey-section" id="education">
+      <div class="section-shell journey-inner">
+        <div class="section-rail"><span>02</span><span>THE JOURNEY</span></div>
+        <div class="section-content">
+          <div class="section-heading heading-wide">
+            <p class="eyebrow">EDUCATION & EXPERIENCE</p>
+            <h2>Still learning.<br><em>Already building.</em></h2>
+            <p class="section-intro">My academic journey and professional training, one step at a time.</p>
           </div>
-
-          <!-- Side column -->
-          <aside class="col-side fade-in delay-1">
-            <div class="sidebar-card">
-              <div class="sidebar-label">At a Glance</div>
-              <ul class="sidebar-list">
-                <li><span>Experience</span> 6 months Web Developer at AJSPIRE Technologies Pvt. Ltd. , Baramati, Dist.
-                  Pune.</li>
-                <li><span>Degree</span> BCA + MCA (ongoing)</li>
-                <li><span>Location</span> Mumbai, India</li>
-                <li><span>Status</span> Open to opportunities</li>
-              </ul>
-            </div>
-            <div class="sidebar-card sidebar-resume mt-3">
-              <div class="sidebar-label">My Resume</div>
-              <a href="Samarth_Sharma_Resume.pdf" target="_blank" rel="noopener"
-                class="btn-blog btn-filled btn-sm w-100 mt-2" data-resume-link="view">
-                <i class="bi bi-file-earmark-text me-1"></i> View Resume
-              </a>
-              <a href="Samarth_Sharma_Resume.pdf" class="btn-blog btn-outline btn-sm w-100 mt-2"
-                data-resume-link="download">
-                <i class="bi bi-download me-1"></i> Download Resume
-              </a>
-            </div>
-          </aside>
-
+          <div class="journey-list">
+            <article class="journey-item">
+              <div class="journey-date">2024 <span>TRAINING</span></div>
+              <div class="journey-detail">
+                <h3>Java Full Stack Developer Trainee</h3>
+                <p class="journey-place">iStepUP Training and Placement</p>
+                <p>Worked on full stack web applications for six months using Java, JSP, Servlets, and MySQL. Built CRUD
+                  systems, admin dashboards, and REST API integrations.</p>
+                <div class="plain-tags"><span>Java</span><span>JSP</span><span>Servlets</span><span>MySQL</span></div>
+              </div>
+              <div class="journey-number">01</div>
+            </article>
+            <article class="journey-item">
+              <div class="journey-date">2025 — NOW <span>POSTGRADUATE</span></div>
+              <div class="journey-detail">
+                <h3>Master of Computer Applications (MCA)</h3>
+                <p class="journey-place">Currently pursuing</p>
+                <p>Focusing on backend systems, database design, and enterprise application development while deepening
+                  my understanding of software architecture.</p>
+                <div class="plain-tags"><span>Backend</span><span>Databases</span><span>Architecture</span></div>
+              </div>
+              <div class="journey-number">02</div>
+            </article>
+            <article class="journey-item">
+              <div class="journey-date">2022 — 2025 <span>UNDERGRADUATE</span></div>
+              <div class="journey-detail">
+                <h3>Bachelor of Computer Applications (BCA)</h3>
+                <p class="journey-place">Savitribai Phule Pune University</p>
+                <p>Graduated with a focus on software development, database management, and web technologies, including
+                  Java programming, data structures, and software engineering principles.</p>
+                <div class="plain-tags"><span>Java</span><span>Databases</span><span>Web technologies</span></div>
+              </div>
+              <div class="journey-number">03</div>
+            </article>
+          </div>
         </div>
       </div>
     </section>
 
-    <div class="section-rule"><span>✦</span></div>
-
-    <!-- ══════════════════════════════════
-         EDUCATION & EXPERIENCE
-    ══════════════════════════════════ -->
-    <section id="education" class="blog-section bg-tinted">
-      <div class="container-blog">
-        <div class="section-heading centered fade-in">
-          <span class="section-kicker">Background</span>
-          <h2 class="section-title">Education &amp; Experience</h2>
-          <p class="section-sub">My academic journey and hands-on professional training.</p>
-          <div class="heading-rule centered-rule"></div>
-        </div>
-        <div class="timeline fade-in">
-
-          <div class="timeline-item">
-            <div class="timeline-dot dot-saffron"></div>
-            <div class="timeline-content">
-              <div class="tl-meta">
-                <span class="tl-badge badge-saffron">Experience</span>
-                <span class="tl-year">2024</span>
-              </div>
-              <h3 class="tl-title">Java Full Stack Developer Trainee at IstepUP Training and Placement</h3>
-              <p class="tl-body">Worked on full stack web applications for six months using Java, JSP, Servlets, MySQL.
-                Built CRUD systems, admin dashboards, and REST API integrations.</p>
-              <div class="tag-row">
-                <span class="tag">Java</span><span class="tag">JSP</span><span class="tag">Servlets</span><span
-                  class="tag">MySQL</span>
-              </div>
-            </div>
+    <section class="section-shell projects-section" id="projects">
+      <div class="section-rail"><span>03</span><span>SELECTED WORK</span></div>
+      <div class="section-content">
+        <div class="projects-heading">
+          <div class="section-heading">
+            <p class="eyebrow">PROJECTS / EXPERIMENTS</p>
+            <h2>Made to <em>work.</em></h2>
           </div>
-
-          <div class="timeline-item">
-            <div class="timeline-dot dot-green"></div>
-            <div class="timeline-content">
-              <div class="tl-meta">
-                <span class="tl-badge badge-green">Postgraduate</span>
-                <span class="tl-year">2025 – Present</span>
-              </div>
-              <h3 class="tl-title">MCA — Master of Computer Applications</h3>
-              <p class="tl-body">Currently pursuing MCA with a focus on backend systems, database design, and enterprise
-                application development. Deepening expertise in modern software architecture.</p>
-              <div class="tag-row">
-                <span class="tag">Backend</span><span class="tag">Enterprise</span><span class="tag">Architecture</span>
-              </div>
-            </div>
-          </div>
-
-          <div class="timeline-item">
-            <div class="timeline-dot dot-indigo"></div>
-            <div class="timeline-content">
-              <div class="tl-meta">
-                <span class="tl-badge badge-indigo">Undergraduate</span>
-                <span class="tl-year">2022 – 2025</span>
-              </div>
-              <h3 class="tl-title">BCA — Bachelor of Computer Applications</h3>
-              <p class="tl-body">Graduate with a focus on software development, database management, and web
-                technologies. Completed coursework in Java programming, data structures, and software engineering
-                principles.</p>
-              <div class="tag-row">
-                <span class="tag">Java</span><span class="tag">Databases</span><span class="tag">Web Tech</span>
-              </div>
-            </div>
-          </div>
-
+          <p class="section-intro">A selection of applications and interfaces I’ve built while learning, exploring, and
+            solving practical problems.</p>
         </div>
-      </div>
-    </section>
-
-    <div class="section-rule"><span>✦</span></div>
-
-    <!-- ══════════════════════════════════
-         PROJECTS
-    ══════════════════════════════════ -->
-    <section id="projects" class="blog-section">
-      <div class="container-blog">
-        <div class="section-heading centered fade-in">
-          <span class="section-kicker">My Work</span>
-          <h2 class="section-title">Featured Projects</h2>
-          <p class="section-sub">Real-world projects built with modern Java full stack technologies.</p>
-          <div class="heading-rule centered-rule"></div>
-        </div>
-
-        <!-- Filter bar -->
-        <div class="filter-bar fade-in" id="projectFilters">
-          <button class="filter-btn active" data-filter="all">All Projects</button>
-          <button class="filter-btn" data-filter="java">Java</button>
-          <button class="filter-btn" data-filter="php">PHP</button>
-        </div>
-
-        <!-- Projects as blog entries -->
-        <div class="projects-list" id="projectGrid">
-
-          <!-- Project 1 -->
-          <article class="project-entry fade-in project-item" data-category="java">
-            <div class="project-thumb">
-              <img src="images/project1.png" alt="Project Idea Generator Screenshot" loading="lazy" />
-              <div class="project-thumb-overlay">
-                <a href="https://project-idea-generator-java.onrender.com/" target="_blank" rel="noopener"
-                  class="thumb-link"><i class="bi bi-box-arrow-up-right"></i> View Live</a>
-                <a href="https://github.com/Negan2004/project-idea-generator-java" target="_blank" rel="noopener"
-                  class="thumb-link"><i class="bi bi-github"></i> GitHub</a>
-              </div>
-            </div>
-            <div class="project-content">
-              <div class="project-meta">
-                <span class="tag tag-java">Java</span>
-                <span class="tag tag-ai">AI</span>
-                <span class="project-stack"><i class="bi bi-stack"></i> Java + Spring Boot</span>
-              </div>
-              <h3 class="project-title">Project Idea Generator</h3>
-              <p class="project-desc">Java Full Stack web application with Admin authentication, CRUD operations, and
-                GitHub API integration to generate project ideas dynamically based on user interests and domain.</p>
-              <div class="project-links">
-                <a href="https://project-idea-generator-java.onrender.com/" target="_blank" rel="noopener"><i
-                    class="bi bi-box-arrow-up-right"></i> View Project</a>
-                <a href="https://github.com/Negan2004/project-idea-generator-java" target="_blank" rel="noopener"><i
-                    class="bi bi-github"></i> View GitHub</a>
+        <div class="filter-bar" id="projectFilters" role="group" aria-label="Filter projects"><button
+            class="filter-btn active" data-filter="all" aria-pressed="true">All <span>05</span></button><button
+            class="filter-btn" data-filter="java" aria-pressed="false">Java</button><button class="filter-btn"
+            data-filter="php" aria-pressed="false">PHP</button><button class="filter-btn" data-filter="frontend"
+            aria-pressed="false">Frontend</button><button class="filter-btn" data-filter="django"
+            aria-pressed="false">Django</button></div>
+        <div class="project-grid" id="projectGrid">
+          <article class="project-card project-featured project-item" data-category="java"><a class="project-image"
+              href="https://project-idea-generator-java.onrender.com/" target="_blank" rel="noopener"
+              aria-label="Open Project Idea Generator live demo"><img src="images/project1.png"
+                alt="Project Idea Generator screenshot" loading="lazy"><span class="image-index">PROJECT /
+                01</span><span class="image-arrow"><i class="bi bi-arrow-up-right"></i></span></a>
+            <div class="project-info">
+              <div class="project-meta"><span>JAVA</span><span>SPRING BOOT</span></div>
+              <h3>Project Idea Generator</h3>
+              <p>Java full-stack web application with admin authentication, CRUD operations, and GitHub API integration
+                to generate project ideas dynamically based on user interests and domain.</p>
+              <div class="project-footer"><span class="stack-note">Java + Spring Boot</span>
+                <div class="project-links"><a href="https://project-idea-generator-java.onrender.com/" target="_blank"
+                    rel="noopener">Live demo <i class="bi bi-arrow-up-right"></i></a><a
+                    href="https://github.com/Negan2004/project-idea-generator-java" target="_blank"
+                    rel="noopener">GitHub <i class="bi bi-arrow-up-right"></i></a></div>
               </div>
             </div>
           </article>
-
-          <!-- Project 2 -->
-
-          <article class="project-entry fade-in delay-1 project-item" data-category="java">
-            <div class="project-thumb">
-              <img src="images/project2.png" alt="JobTrack Recruitment Management System Screenshot" loading="lazy" />
-
-              <div class="project-thumb-overlay">
-                <a href="https://github.com/Negan2004/JobTrack" target="_blank" rel="noopener" class="thumb-link">
-                  <i class="bi bi-github"></i> GitHub
-                </a>
-              </div>
-            </div>
-
-            <div class="project-content">
-              <div class="project-meta">
-                <span class="tag tag-java">Java</span>
-                <span class="project-stack">
-                  <i class="bi bi-stack"></i>
-                  Java 21 + Spring Boot + PostgreSQL
-                </span>
-              </div>
-
-              <h3 class="project-title">JobTrack</h3>
-
-              <p class="project-desc">
-                A full-stack job application and recruitment management
-                platform built using Java 21, Spring Boot, Spring Security,
-                and PostgreSQL. It supports candidate, recruiter, and admin
-                roles, featuring job postings, application management,
-                application status tracking, interview scheduling, and
-                role-based dashboards.
-              </p>
-
-              <div class="project-links">
-                <a href="https://github.com/Negan2004/JobTrack" target="_blank" rel="noopener">
-                  <i class="bi bi-github"></i> View GitHub
-                </a>
+          <article class="project-card project-item" data-category="java"><a class="project-image"
+              href="https://github.com/Negan2004/JobTrack" target="_blank" rel="noopener"
+              aria-label="Open JobTrack on GitHub"><img src="images/project2.png"
+                alt="JobTrack recruitment management system screenshot" loading="lazy"><span class="image-index">PROJECT
+                / 02</span><span class="image-arrow"><i class="bi bi-arrow-up-right"></i></span></a>
+            <div class="project-info">
+              <div class="project-meta"><span>JAVA 21</span><span>POSTGRESQL</span></div>
+              <h3>JobTrack</h3>
+              <p>A full-stack job application and recruitment platform with candidate, recruiter, and admin roles, job
+                postings, application tracking, interview scheduling, and role-based dashboards.</p>
+              <div class="project-footer"><span class="stack-note">Spring Boot + PostgreSQL</span>
+                <div class="project-links"><a href="https://github.com/Negan2004/JobTrack" target="_blank"
+                    rel="noopener">GitHub <i class="bi bi-arrow-up-right"></i></a></div>
               </div>
             </div>
           </article>
-
-          <!-- Project 3 -->
-          <article class="project-entry fade-in delay-2 project-item" data-category="php">
-            <div class="project-thumb">
-              <img src="images/project3.png" alt="Pharmacy Inventory Management System Screenshot" loading="lazy" />
-              <div class="project-thumb-overlay">
-                <a href="https://github.com/Negan2004/Pharmacy-Inventory-Management-System" target="_blank"
-                  rel="noopener" class="thumb-link">
-                  <i class="bi bi-github"></i> GitHub
-                </a>
-              </div>
-            </div>
-            <div class="project-content">
-              <div class="project-meta">
-                <span class="tag tag-php">PHP</span>
-                <span class="project-stack"><i class="bi bi-stack"></i> PHP + MySQL</span>
-              </div>
-              <h3 class="project-title">Pharmacy Inventory Management System</h3>
-              <p class="project-desc">PHP and MySQL-based inventory management system for pharmacies, featuring product
-                tracking, stock management, expiry alerts, and comprehensive sales reporting with charts.</p>
-              <div class="project-links">
-                <a href="https://github.com/Negan2004/Pharmacy-Inventory-Management-System" target="_blank"
-                  rel="noopener">
-                  <i class="bi bi-github"></i> View GitHub
-                </a>
+          <article class="project-card project-item" data-category="php"><a class="project-image"
+              href="https://github.com/Negan2004/Pharmacy-Inventory-Management-System" target="_blank" rel="noopener"
+              aria-label="Open Pharmacy Inventory Management System on GitHub"><img src="images/project3.png"
+                alt="Pharmacy Inventory Management System screenshot" loading="lazy"><span class="image-index">PROJECT /
+                03</span><span class="image-arrow"><i class="bi bi-arrow-up-right"></i></span></a>
+            <div class="project-info">
+              <div class="project-meta"><span>PHP</span><span>MYSQL</span></div>
+              <h3>Pharmacy Inventory Management System</h3>
+              <p>Inventory management system for pharmacies featuring product tracking, stock management, expiry alerts,
+                and sales reporting with charts.</p>
+              <div class="project-footer"><span class="stack-note">PHP + MySQL</span>
+                <div class="project-links"><a href="https://github.com/Negan2004/Pharmacy-Inventory-Management-System"
+                    target="_blank" rel="noopener">GitHub <i class="bi bi-arrow-up-right"></i></a></div>
               </div>
             </div>
           </article>
-
-          <!-- Project 4 -->
-
-          <article class="project-entry fade-in delay-2 project-item" data-category="frontend">
-            <div class="project-thumb">
-              <img src="images/project4.png" alt="Shri SP Coaching Classes Website Demo" loading="lazy" />
-              <div class="project-thumb-overlay">
-
-                <a href="https://shri-sp-coaching-classes-demo.vercel.app/" target="_blank" rel="noopener"
-                  class="thumb-link"><i class="bi bi-box-arrow-up-right"></i> View Live</a>
-
-                <a href="https://github.com/Negan2004/shri-sp-coaching-classes-demo" target="_blank"
-                  rel="noopener noreferrer" class="thumb-link">
-                  <i class="bi bi-github"></i> GitHub
-                </a>
-
-              </div>
-            </div>
-
-            <div class="project-content">
-              <div class="project-meta">
-                <span class="tag tag-frontend">Frontend</span>
-                <span class="project-stack">
-                  <i class="bi bi-stack"></i> HTML + CSS + JavaScript
-                </span>
-              </div>
-
-              <h3 class="project-title">Shri SP Coaching Classes Website</h3>
-
-              <p class="project-desc">
-                A front-end website demo created for a client, designed to present
-                coaching classes, courses, and relevant information through a clean,
-                accessible, and user-friendly interface.
-              </p>
-
-              <div class="project-links">
-                <a href="https://shri-sp-coaching-classes-demo.vercel.app/" target="_blank" rel="noopener noreferrer">
-                  <i class="bi bi-box-arrow-up-right"></i> Live Demo
-                </a>
-                <a href="https://github.com/Negan2004/shri-sp-coaching-classes-demo" target="_blank"
-                  rel="noopener noreferrer">
-                  <i class="bi bi-github"></i> View GitHub
-                </a>
+          <article class="project-card project-item" data-category="frontend"><a class="project-image"
+              href="https://shri-sp-coaching-classes-demo.vercel.app/" target="_blank" rel="noopener"
+              aria-label="Open Shri SP Coaching Classes live demo"><img src="images/project4.png"
+                alt="Shri SP Coaching Classes website screenshot" loading="lazy"><span class="image-index">PROJECT /
+                04</span><span class="image-arrow"><i class="bi bi-arrow-up-right"></i></span></a>
+            <div class="project-info">
+              <div class="project-meta"><span>FRONTEND</span><span>CLIENT DEMO</span></div>
+              <h3>Shri SP Coaching Classes Website</h3>
+              <p>A front-end website demo created for a client to present coaching classes, courses, and relevant
+                information through a clean, accessible, user-friendly interface.</p>
+              <div class="project-footer"><span class="stack-note">HTML + CSS + JavaScript</span>
+                <div class="project-links"><a href="https://shri-sp-coaching-classes-demo.vercel.app/" target="_blank"
+                    rel="noopener">Live demo <i class="bi bi-arrow-up-right"></i></a><a
+                    href="https://github.com/Negan2004/shri-sp-coaching-classes-demo" target="_blank"
+                    rel="noopener">GitHub <i class="bi bi-arrow-up-right"></i></a></div>
               </div>
             </div>
           </article>
+          <article class="project-card project-item" data-category="django"><a class="project-image"
+              href="https://github.com/Negan2004/LaunchPad" target="_blank" rel="noopener"
+              aria-label="Open LaunchPad on GitHub"><img src="images/project5.png"
+                alt="LaunchPad developer community platform screenshot" loading="lazy"><span class="image-index">PROJECT
+                / 05</span><span class="image-arrow"><i class="bi bi-arrow-up-right"></i></span></a>
+            <div class="project-info">
+              <div class="project-meta"><span>DJANGO</span><span>POSTGRESQL</span></div>
+              <h3>LaunchPad</h3>
+              <p>A developer community platform designed to manage, track, review, and showcase college projects.
+                Features include role-based access, project management, comments, likes, bookmarks, following, and
+                project showcases.</p>
+              <div class="project-footer"><span class="stack-note">Django + PostgreSQL</span>
+                <div class="project-links"><a href="https://github.com/Negan2004/LaunchPad" target="_blank"
+                    rel="noopener">GitHub <i class="bi bi-arrow-up-right"></i></a></div>
+              </div>
+            </div>
+          </article>
+        </div>
+        <p class="project-count" id="projectCount" aria-live="polite">Showing 5 projects</p>
+      </div>
+    </section>
 
-
+    <section class="skills-section" id="skills">
+      <div class="section-shell skills-inner">
+        <div class="section-rail"><span>04</span><span>TOOLKIT</span></div>
+        <div class="section-content skills-layout">
+          <div class="section-heading">
+            <p class="eyebrow">SKILLS & TECHNOLOGIES</p>
+            <h2>The tools I’m<br><em>growing with.</em></h2>
+            <p class="section-intro">My current technical toolkit across backend, frontend, databases, and development
+              tools.</p>
+          </div>
+          <div class="skill-columns">
+            <div class="skill-category"><span class="skill-number">01 / BACKEND</span>
+              <h3>Application logic</h3>
+              <div class="skill-list"><span>Java</span><span>Servlets</span><span>JSP</span><span>PHP</span><span>REST
+                  API</span><span>MVC</span></div>
+            </div>
+            <div class="skill-category"><span class="skill-number">02 / FRONTEND</span>
+              <h3>Web interfaces</h3>
+              <div class="skill-list"><span>HTML</span><span>CSS</span><span>JavaScript</span><span>Bootstrap</span>
+              </div>
+            </div>
+            <div class="skill-category"><span class="skill-number">03 / DATA & TOOLS</span>
+              <h3>Working with data</h3>
+              <div class="skill-list"><span>MySQL</span><span>PostgreSQL</span><span>Git</span><span>GitHub</span></div>
+            </div>
+          </div>
+          <div class="working-note"><span class="working-icon"><i class="bi bi-braces"></i></span>
+            <div><strong>How I approach a problem</strong>
+              <p>I like breaking a problem into manageable parts, understanding why something fails, testing a solution,
+                and learning from the process.</p>
+            </div>
+          </div>
+          <div class="qualities">
+            <div><span>01</span><strong>Fast learner</strong>
+              <p>Continuously improving skills and adapting to new tools and frameworks.</p>
+            </div>
+            <div><span>02</span><strong>Problem solver</strong>
+              <p>Breaking down challenges and building practical solutions from the ground up.</p>
+            </div>
+            <div><span>03</span><strong>Team-minded</strong>
+              <p>Eager to contribute, learn from experienced developers, and grow with a team.</p>
+            </div>
+          </div>
         </div>
       </div>
     </section>
 
-    <div class="section-rule"><span>✦</span></div>
-
-    <!-- ══════════════════════════════════
-         SKILLS
-    ══════════════════════════════════ -->
-    <section id="skills" class="blog-section bg-tinted">
-      <div class="container-blog">
-        <div class="two-col-layout">
-
-          <div class="col-main fade-in">
-            <div class="section-heading">
-              <span class="section-kicker">Technical Stack</span>
-              <h2 class="section-title">Skills &amp; Technologies</h2>
-              <p class="section-sub">My core technical skills across backend, frontend, and database technologies.</p>
-              <div class="heading-rule"></div>
-            </div>
-
-            <div class="skills-group">
-              <div class="skills-category">
-                <h4 class="skills-cat-label">Backend</h4>
-                <div class="skills-tags">
-                  <span class="skill-tag"><i class="bi bi-cup-hot-fill"></i> Java</span>
-                  <span class="skill-tag"><i class="bi bi-server"></i> Servlets</span>
-                  <span class="skill-tag"><i class="bi bi-filetype-html"></i> JSP</span>
-                  <span class="skill-tag"><i class="bi bi-filetype-php"></i> PHP</span>
-                  <span class="skill-tag"><i class="bi bi-gear-wide-connected"></i> REST API</span>
-                  <span class="skill-tag"><i class="bi bi-layout-three-columns"></i> MVC</span>
-                </div>
-              </div>
-              <div class="skills-category">
-                <h4 class="skills-cat-label">Frontend</h4>
-                <div class="skills-tags">
-                  <span class="skill-tag"><i class="bi bi-filetype-html"></i> HTML</span>
-                  <span class="skill-tag"><i class="bi bi-filetype-css"></i> CSS</span>
-                  <span class="skill-tag"><i class="bi bi-filetype-js"></i> JavaScript</span>
-                  <span class="skill-tag"><i class="bi bi-bootstrap-fill"></i> Bootstrap</span>
-                </div>
-              </div>
-              <div class="skills-category">
-                <h4 class="skills-cat-label">Database &amp; Tools</h4>
-                <div class="skills-tags">
-                  <span class="skill-tag"><i class="bi bi-database-fill"></i> MySQL</span>
-                  <span class="skill-tag"><i class="bi bi-database-fill"></i> PostgreSQL</span>
-                  <span class="skill-tag"><i class="bi bi-git"></i> Git</span>
-                  <span class="skill-tag"><i class="bi bi-arrow-repeat"></i> GitHub</span>
-                </div>
-              </div>
-            </div>
+    <section class="section-shell certificates-section" id="certificates">
+      <div class="section-rail"><span>05</span><span>RECOGNITION</span></div>
+      <div class="section-content">
+        <div class="cert-heading">
+          <div class="section-heading">
+            <p class="eyebrow">CERTIFICATES & MILESTONES</p>
+            <h2>Proof of the <em>process.</em></h2>
           </div>
-
-          <!-- Why Hire Me as sidebar -->
-          <aside class="col-side fade-in delay-1">
-            <div class="section-heading">
-              <span class="section-kicker">Why Hire Me</span>
-              <h2 class="section-title" style="font-size:1.4rem;">What I Bring to Your Team</h2>
-              <div class="heading-rule"></div>
-            </div>
-            <div class="why-list">
-              <div class="why-item">
-              </div>
-              <div class="why-item">
-                <i class="bi bi-rocket-takeoff-fill why-icon"></i>
-                <div>
-                  <strong>Fast Learner</strong>
-                  <p>Passionate about continuously improving skills. I quickly adapt to new technologies and frameworks.
-                  </p>
-                </div>
-              </div>
-              <div class="why-item">
-                <i class="bi bi-puzzle-fill why-icon"></i>
-                <div>
-                  <strong>Problem Solver</strong>
-                  <p>Enjoy breaking down complex problems and building efficient, scalable solutions from scratch.</p>
-                </div>
-              </div>
-              <div class="why-item">
-                <i class="bi bi-people-fill why-icon"></i>
-                <div>
-                  <strong>Team Player</strong>
-                  <p>Collaborative mindset, eager to contribute, learn from seniors, and grow within a professional
-                    team.</p>
-                </div>
-              </div>
-            </div>
-          </aside>
-
+          <p class="section-intro">Training, coursework, and team achievements along the way.</p>
         </div>
+        <div class="cert-grid" id="certGrid">
+          <article class="cert-card"><a class="cert-image" href="images/Full_Stack.jpg" target="_blank"
+              rel="noopener"><img src="images/Full_Stack.jpg" alt="Java Full Stack Certification"
+                loading="lazy"><span>VIEW CERTIFICATE ↗</span></a>
+            <div class="cert-info">
+              <div class="cert-topline"><span>FULL STACK</span><span>2024</span></div>
+              <h3>Java Full Stack Certification</h3>
+              <p class="cert-issuer">iStepUp Training & Placement Center</p>
+              <p>Training covering HTML, CSS, Bootstrap, JavaScript, PHP, Advanced Java, Spring Boot, and MySQL.</p>
+              <div class="cert-bottom">AUG — NOV 2024 <a href="images/Full_Stack.jpg" target="_blank" rel="noopener"
+                  aria-label="View Java Full Stack certificate"><i class="bi bi-arrow-up-right"></i></a></div>
+            </div>
+          </article>
+          <article class="cert-card"><a class="cert-image" href="images/RDBMS.png" target="_blank" rel="noopener"><img
+                src="images/RDBMS.png" alt="RDBMS PostgreSQL Training Certification" loading="lazy"><span>VIEW
+                CERTIFICATE ↗</span></a>
+            <div class="cert-info">
+              <div class="cert-topline"><span>RDBMS</span><span>2023</span></div>
+              <h3>RDBMS PostgreSQL Training Certification</h3>
+              <p class="cert-issuer">Spoken Tutorial Project, IIT Bombay</p>
+              <p>PostgreSQL test completed at Shivnagar Vidya Prasarak Mandal's College. Credits: 1 · Score: 52.50%.</p>
+              <div class="cert-bottom">30 SEP 2023 <a href="images/RDBMS.png" target="_blank" rel="noopener"
+                  aria-label="View PostgreSQL certificate"><i class="bi bi-arrow-up-right"></i></a></div>
+            </div>
+          </article>
+          <article class="cert-card"><a class="cert-image" href="images/SoftSkills.jpg" target="_blank"
+              rel="noopener"><img src="images/SoftSkills.jpg" alt="NPTEL Elite Certificate in Soft Skill Development"
+                loading="lazy"><span>VIEW CERTIFICATE ↗</span></a>
+            <div class="cert-info">
+              <div class="cert-topline"><span>ELITE</span><span>2026</span></div>
+              <h3>Soft Skill Development</h3>
+              <p class="cert-issuer">NPTEL — IIT Kharagpur</p>
+              <p>Completed the 8-week NPTEL course in Soft Skill Development with an Elite certificate.</p>
+              <div class="cert-bottom">JUL — SEP 2026 · 76% <a href="images/SoftSkills.jpg" target="_blank"
+                  rel="noopener" aria-label="View Soft Skill certificate"><i class="bi bi-arrow-up-right"></i></a></div>
+            </div>
+          </article>
+          <article class="cert-card"><a class="cert-image" href="images/CyberSecurity.jpg" target="_blank"
+              rel="noopener"><img src="images/CyberSecurity.jpg" alt="NPTEL Certificate in Cyber Security and Privacy"
+                loading="lazy"><span>VIEW CERTIFICATE ↗</span></a>
+            <div class="cert-info">
+              <div class="cert-topline"><span>CERTIFIED</span><span>2026</span></div>
+              <h3>Cyber Security and Privacy</h3>
+              <p class="cert-issuer">NPTEL — IIT Madras</p>
+              <p>Successfully completed the 12-week NPTEL course in Cyber Security and Privacy.</p>
+              <div class="cert-bottom">JUL — OCT 2026 · 55% <a href="images/CyberSecurity.jpg" target="_blank"
+                  rel="noopener" aria-label="View Cyber Security certificate"><i class="bi bi-arrow-up-right"></i></a>
+              </div>
+            </div>
+          </article>
+          <article class="cert-card"><a class="cert-image" href="images/hackathon.jpeg" target="_blank"
+              rel="noopener"><img src="images/hackathon.jpeg"
+                alt="Winner certificate for Campus Internal Hackathon 2026" loading="lazy"><span>VIEW CERTIFICATE
+                ↗</span></a>
+            <div class="cert-info">
+              <div class="cert-topline"><span>1ST RANK</span><span>2026</span></div>
+              <h3>Smart India Hackathon 2026</h3>
+              <p class="cert-issuer">VIVA Institute of Technology</p>
+              <p>Secured 1st rank in the Campus Internal Hackathon as part of Team The Marauders.</p>
+              <div class="cert-bottom">4 SEP 2026 · THE MARAUDERS <a href="images/hackathon.jpeg" target="_blank"
+                  rel="noopener" aria-label="View hackathon certificate"><i class="bi bi-arrow-up-right"></i></a></div>
+            </div>
+          </article>
+          <article class="cert-card"><a class="cert-image" href="images/startup.jpeg" target="_blank"
+              rel="noopener"><img src="images/startup.jpeg"
+                alt="Certificate of achievement for LaunchPad startup competition" loading="lazy"><span>VIEW CERTIFICATE
+                ↗</span></a>
+            <div class="cert-info">
+              <div class="cert-topline"><span>2ND RANK</span><span>2026</span></div>
+              <h3>Intra-College Startup Competition</h3>
+              <p class="cert-issuer">Institution's Innovation Council — VIVA Institute of Technology</p>
+              <p>Secured 2nd rank for LaunchPad, a student project platform, in the intra-college startup competition.
+              </p>
+              <div class="cert-bottom">21 SEP 2026 <a href="images/startup.jpeg" target="_blank" rel="noopener"
+                  aria-label="View startup competition certificate"><i class="bi bi-arrow-up-right"></i></a></div>
+            </div>
+          </article>
+        </div>
+        <button class="show-certificates" id="showCertificates" aria-expanded="false">Show all certificates <i
+            class="bi bi-arrow-down-right"></i></button>
       </div>
     </section>
 
-    <div class="section-rule"><span>✦</span></div>
-
-    <!-- ══════════════════════════════════
-         CERTIFICATES
-    ══════════════════════════════════ -->
-    <section id="certificates" class="blog-section">
-      <div class="container-blog">
-        <div class="section-heading centered fade-in">
-          <span class="section-kicker">Credentials</span>
-          <h2 class="section-title">My Certificates</h2>
-          <p class="section-sub">Professional certifications validating my technical expertise.</p>
-          <div class="heading-rule centered-rule"></div>
-        </div>
-
-        <div class="certs-grid fade-in">
-
-          <!-- Java fullStack -->
-
-          <div class="cert-card">
-            <div class="cert-img-wrap">
-              <img src="images/Full_Stack.jpg" alt="Java Full Stack Certification" loading="lazy" />
-            </div>
-            <div class="cert-body">
-              <span class="tag tag-java">Full Stack</span>
-              <h4 class="cert-title">Java Full Stack Certification</h4>
-              <p class="cert-issuer"><i class="bi bi-building"></i> iStepUp Training &amp; Placement Center</p>
-              <p class="cert-desc">Complete Full Stack Development Training covering HTML, CSS, Bootstrap, JavaScript,
-                PHP, Advanced Java, Spring Boot, and MySQL — conducted by iStepUp Training &amp; Placement Center.</p>
-              <div class="cert-foot">
-                <span class="cert-date"><i class="bi bi-calendar3"></i> Aug 2024 – Nov 2024</span>
-                <a href="images/Full_Stack.jpg" target="_blank" rel="noopener" class="cert-view"><i
-                    class="bi bi-arrows-fullscreen"></i> View</a>
-              </div>
-            </div>
+    <section class="contact-section" id="contact">
+      <div class="section-shell contact-inner">
+        <div class="section-rail"><span>06</span><span>LET’S CONNECT</span></div>
+        <div class="section-content contact-layout">
+          <div class="contact-intro">
+            <p class="eyebrow">HAVE A ROLE OR IDEA IN MIND?</p>
+            <h2>Good things<br>start with <em>hello.</em></h2>
+            <p>I’m actively looking for entry-level Java Full Stack Developer opportunities. I’d love to contribute to a
+              team, keep learning, and grow as a developer.</p>
+            <div class="contact-detail"><span>EMAIL ME DIRECTLY</span><a
+                href="mailto:samugsharma1111@gmail.com">samugsharma1111@gmail.com <i
+                  class="bi bi-arrow-up-right"></i></a></div>
+            <div class="social-row"><a href="https://www.linkedin.com/in/samarth-sharma-java/" target="_blank"
+                rel="noopener noreferrer">LinkedIn <i class="bi bi-arrow-up-right"></i></a><a
+                href="https://github.com/Negan2004" target="_blank" rel="noopener noreferrer">GitHub <i
+                  class="bi bi-arrow-up-right"></i></a></div>
+            <p class="contact-location"><i class="bi bi-geo-alt"></i> Mumbai, Maharashtra, India · Pursuing MCA</p>
           </div>
-
-          <!-- PostgreSQL -->
-
-          <div class="cert-card">
-            <div class="cert-img-wrap">
-              <img src="images/RDBMS.png" alt="RDBMS PostgreSQL Training Certification" loading="lazy" />
+          <form class="contact-form" id="contactForm" novalidate>
+            <div class="form-heading"><span>01 — SEND A MESSAGE</span>
+              <p>All fields are required.</p>
             </div>
-            <div class="cert-body">
-              <span class="tag tag-rdbms">RDBMS</span>
-              <h4 class="cert-title">RDBMS PostgreSQL Training Certification</h4>
-              <p class="cert-issuer"><i class="bi bi-building"></i> Spoken Tutorial Project, IIT Bombay</p>
-              <p class="cert-desc">Successful completion of RDBMS PostgreSQL test via Spoken Tutorial Project, IIT
-                Bombay. Conducted at Shivnagar Vidya Prasarak Mandal's College. Credits: 1 | Score: 52.50%</p>
-              <div class="cert-foot">
-                <span class="cert-date"><i class="bi bi-calendar3"></i> September 30th, 2023</span>
-                <a href="images/RDBMS.png" target="_blank" rel="noopener" class="cert-view"><i
-                    class="bi bi-arrows-fullscreen"></i> View</a>
-              </div>
+            <div class="form-row">
+              <div class="form-group"><label for="name">Your name</label><input id="name" name="name" class="cf-input"
+                  type="text" placeholder="Name" autocomplete="name" required><span class="cf-err" id="nameErr">Please
+                  enter your name (at least 2 characters).</span></div>
+              <div class="form-group"><label for="email">Email address</label><input id="email" name="email"
+                  class="cf-input" type="email" placeholder="you@example.com" autocomplete="email" required><span
+                  class="cf-err" id="emailErr">Please enter a valid email address.</span></div>
             </div>
-          </div>
-
-
-          <!-- Soft Skills Development — NPTEL -->
-          <div class="cert-card">
-            <div class="cert-img-wrap">
-              <img src="images/SoftSkills.jpg" alt="NPTEL Elite Certificate in Soft Skill Development" loading="lazy" />
+            <div class="form-group"><label for="subject">Subject</label><input id="subject" name="subject"
+                class="cf-input" type="text" placeholder="What would you like to discuss?" required><span class="cf-err"
+                id="subjectErr">Please enter a subject (at least 3 characters).</span></div>
+            <div class="form-group"><label for="message">Message</label><textarea id="message" name="message"
+                class="cf-input" placeholder="Tell me a little about it..." rows="5" required></textarea><span
+                class="cf-err" id="messageErr">Please enter a message of at least 10 characters.</span></div>
+            <button class="button button-dark submit-button" type="submit" id="submitBtn"><span class="btn-text">Send
+                message <i class="bi bi-arrow-up-right"></i></span><span class="btn-loader" hidden><i
+                  class="bi bi-arrow-repeat spin"></i> Sending…</span></button>
+            <div class="form-feedback form-error" id="formError" hidden role="alert"></div>
+            <div class="form-success" id="formSuccess" hidden role="status"><i
+                class="bi bi-check-circle"></i><strong>Message sent.</strong>
+              <p>Thanks for reaching out. I’ll get back to you soon.</p>
             </div>
-
-            <div class="cert-body">
-              <span class="tag tag-c">ELITE</span>
-              <h4 class="cert-title">Soft Skill Development</h4>
-
-              <p class="cert-issuer">
-                <i class="bi bi-building"></i>
-                NPTEL — IIT Kharagpur
-              </p>
-
-              <p class="cert-desc">
-                Completed the 8-week NPTEL course in Soft Skill Development
-                with an Elite certificate.
-              </p>
-
-              <div class="cert-foot">
-                <span class="cert-date">
-                  Jul–Sep 2026 | Score: 76% | 3 recommended credits
-                </span>
-
-                <a href="images/SoftSkills.jpg" target="_blank" rel="noopener noreferrer" class="cert-view">
-                  <i class="bi bi-arrows-fullscreen"></i> View
-                </a>
-              </div>
-            </div>
-          </div>
-
-
-          <!-- Cyber Security and Privacy — NPTEL -->
-          <div class="cert-card">
-            <div class="cert-img-wrap">
-              <img src="images/CyberSecurity.jpg" alt="NPTEL Certificate in Cyber Security and Privacy"
-                loading="lazy" />
-            </div>
-
-            <div class="cert-body">
-              <span class="tag tag-c">CERTIFIED</span>
-              <h4 class="cert-title">Cyber Security and Privacy</h4>
-
-              <p class="cert-issuer">
-                <i class="bi bi-building"></i>
-                NPTEL — IIT Madras
-              </p>
-
-              <p class="cert-desc">
-                Successfully completed the 12-week NPTEL course in
-                Cyber Security and Privacy.
-              </p>
-
-              <div class="cert-foot">
-                <span class="cert-date">
-                  Jul–Oct 2026 | Score: 55% | 4 recommended credits
-                </span>
-
-                <a href="images/CyberSecurity.jpg" target="_blank" rel="noopener noreferrer" class="cert-view">
-                  <i class="bi bi-arrows-fullscreen"></i> View
-                </a>
-              </div>
-            </div>
-          </div>
-
-
-          <!-- Smart India Hackathon 2026 — Winner -->
-          <div class="cert-card">
-            <div class="cert-img-wrap">
-              <img src="images/hackathon.jpeg" alt="Winner certificate for Campus Internal Hackathon 2026"
-                loading="lazy" />
-            </div>
-
-            <div class="cert-body">
-              <span class="tag tag-c">1ST RANK</span>
-              <h4 class="cert-title">Smart India Hackathon 2026</h4>
-
-              <p class="cert-issuer">
-                <i class="bi bi-trophy"></i>
-                VIVA Institute of Technology
-              </p>
-
-              <p class="cert-desc">
-                Secured 1st rank in the Campus Internal Hackathon for
-                Smart India Hackathon 2026 as part of Team The Marauders.
-              </p>
-
-              <div class="cert-foot">
-                <span class="cert-date">
-                  4 September 2026 | Team: The Marauders
-                </span>
-
-                <a href="images/hackathon.jpeg" target="_blank" rel="noopener noreferrer" class="cert-view">
-                  <i class="bi bi-arrows-fullscreen"></i> View
-                </a>
-              </div>
-            </div>
-          </div>
-
-
-          <!-- LaunchPad — Startup Competition -->
-          <div class="cert-card">
-            <div class="cert-img-wrap">
-              <img src="images/startup.jpeg" alt="Certificate of achievement for LaunchPad startup competition"
-                loading="lazy" />
-            </div>
-
-            <div class="cert-body">
-              <span class="tag tag-c">2ND RANK</span>
-              <h4 class="cert-title">Intra-College Startup Competition</h4>
-
-              <p class="cert-issuer">
-                <i class="bi bi-lightbulb"></i>
-                Institution's Innovation Council (IIC)
-                — VIVA Institute of Technology
-              </p>
-
-              <p class="cert-desc">
-                Secured 2nd rank for LaunchPad, a student project platform,
-                in the intra-college startup competition.
-              </p>
-
-              <div class="cert-foot">
-                <span class="cert-date">
-                  21 September 2026 | Team Leader: Samarth Ganesh Sharma
-                </span>
-
-                <a href="images/startup.jpeg" target="_blank" rel="noopener noreferrer" class="cert-view">
-                  <i class="bi bi-arrows-fullscreen"></i> View
-                </a>
-              </div>
-            </div>
-          </div>
-
-
-
-
-
+            <p class="form-note">Your message is submitted securely through the existing FormSubmit integration.</p>
+          </form>
         </div>
       </div>
     </section>
-
-    <div class="section-rule"><span>✦</span></div>
-
-    <!-- ══════════════════════════════════
-         CONTACT
-    ══════════════════════════════════ -->
-    <section id="contact" class="blog-section bg-tinted">
-      <div class="container-blog">
-        <div class="two-col-layout">
-
-          <div class="col-main fade-in">
-            <div class="section-heading">
-              <span class="section-kicker">Get In Touch</span>
-              <h2 class="section-title">Let's Work Together</h2>
-              <p class="section-sub">I'm actively looking for entry-level Java Full Stack Developer roles. Let's connect
-                — I'd love to contribute to your team and grow as a developer.</p>
-              <div class="heading-rule"></div>
-            </div>
-
-            <form class="contact-form" id="contactForm" novalidate>
-              <div class="form-row">
-                <div class="form-group">
-                  <label for="name">Full Name *</label>
-                  <input type="text" id="name" name="name" class="cf-input" placeholder="Your name" required />
-                  <span class="cf-err" id="nameErr">Please enter your name.</span>
-                </div>
-                <div class="form-group">
-                  <label for="email">Email Address *</label>
-                  <input type="email" id="email" name="email" class="cf-input" placeholder="your@email.com" required />
-                  <span class="cf-err" id="emailErr">Please enter a valid email.</span>
-                </div>
-              </div>
-              <div class="form-group">
-                <label for="subject">Subject *</label>
-                <input type="text" id="subject" name="subject" class="cf-input" placeholder="What's this about?"
-                  required />
-                <span class="cf-err" id="subjectErr">Please enter a subject.</span>
-              </div>
-              <div class="form-group">
-                <label for="message">Your Message *</label>
-                <textarea id="message" name="message" class="cf-input cf-textarea"
-                  placeholder="Write your message here..." required rows="5"></textarea>
-                <span class="cf-err" id="messageErr">Please write your message.</span>
-              </div>
-              <button type="submit" class="btn-blog btn-filled btn-submit" id="submitBtn">
-                <span class="btn-text"><i class="bi bi-send me-2"></i>Send Message</span>
-                <span class="btn-loader d-none"><i class="bi bi-hourglass-split me-2"></i>Sending...</span>
-              </button>
-              <div class="form-feedback form-error d-none" id="formError"></div>
-              <div class="form-success d-none" id="formSuccess">
-                <i class="bi bi-check-circle-fill"></i>
-                <h4>Message Received!</h4>
-                <p>Thanks for reaching out. I'll get back to you soon!</p>
-              </div>
-            </form>
-          </div>
-
-          <aside class="col-side fade-in delay-1">
-            <div class="sidebar-card">
-              <div class="sidebar-label">Contact Info</div>
-              <ul class="contact-info-list">
-                <li>
-                  <i class="bi bi-envelope-fill ci-icon"></i>
-                  <div>
-                    <span class="ci-label">Email</span>
-                    <span class="ci-value">samugsharma1111@gmail.com</span>
-                  </div>
-                </li>
-                <li>
-                  <i class="bi bi-geo-alt-fill ci-icon"></i>
-                  <div>
-                    <span class="ci-label">Location</span>
-                    <span class="ci-value">Mumbai, Maharashtra, India</span>
-                  </div>
-                </li>
-                <li>
-                  <i class="bi bi-mortarboard-fill ci-icon"></i>
-                  <div>
-                    <span class="ci-label">Currently</span>
-                    <span class="ci-value">Pursuing MCA — Available for Opportunities</span>
-                  </div>
-                </li>
-              </ul>
-            </div>
-            <div class="sidebar-card mt-3">
-              <div class="sidebar-label">Find Me Online</div>
-              <div class="social-links">
-                <a href="https://www.linkedin.com/in/samarth-sharma-java/" target="_blank" rel="noopener noreferrer"
-                  class="social-link" aria-label="LinkedIn">
-                  <i class="bi bi-linkedin"></i> LinkedIn
-                </a>
-
-                <a href="https://github.com/Negan2004" target="_blank" rel="noopener noreferrer" class="social-link"
-                  aria-label="GitHub">
-                  <i class="bi bi-github"></i> GitHub
-                </a>
-
-
-              </div>
-            </div>
-          </aside>
-
-        </div>
-      </div>
-    </section>
-
   </main>
 
-  <!-- ══════════════════════════════════
-       FOOTER
-  ══════════════════════════════════ -->
-  <footer class="site-footer">
-    <div class="container-blog">
-      <div class="footer-grid">
-        <div class="footer-brand">
-          <div class="footer-name">Samarth Sharma</div>
-          <p class="footer-about">Java Full Stack Developer | MCA Student | Passionate about building scalable web
-            applications and growing as a professional software engineer.</p>
-          <div class="footer-socials">
-            <a href="https://www.linkedin.com/in/samarth-sharma-java/" target="_blank" rel="noopener noreferrer"
-              aria-label="LinkedIn">
-              <i class="bi bi-linkedin"></i>
-            </a>
-
-            <a href="https://github.com/Negan2004" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
-              <i class="bi bi-github"></i>
-            </a>
-
-          </div>
-        </div>
-        <div class="footer-links-col">
-          <h6>Quick Links</h6>
-          <ul>
-            <li><a href="#about">About Me</a></li>
-            <li><a href="#education">Education</a></li>
-            <li><a href="#projects">Projects</a></li>
-            <li><a href="#skills">Skills</a></li>
-            <li><a href="#certificates">Certificates</a></li>
-          </ul>
-        </div>
-        <div class="footer-stack-col">
-          <h6>Tech Stack</h6>
-          <div class="footer-tags">
-            <span><i class="bi bi-cup-hot-fill"></i> Java</span>
-            <span><i class="bi bi-gear-fill"></i> Spring Boot</span>
-            <span><i class="bi bi-database-fill"></i> MySQL</span>
-            <span><i class="bi bi-filetype-html"></i> JSP</span>
-            <span><i class="bi bi-filetype-php"></i> PHP</span>
-            <span><i class="bi bi-bootstrap-fill"></i> Bootstrap</span>
-            <span><i class="bi bi-git"></i> Git</span>
-          </div>
-        </div>
-      </div>
-      <div class="footer-bottom">
-        <span>&copy; 2026 Samarth Ganesh Sharma. All rights reserved.</span>
-        <div class="footer-bottom-links">
-          <a href="#hero">Back to Top ↑</a>
-          <a href="#contact">Hire Me</a>
-        </div>
-      </div>
+  <footer class="footer">
+    <div class="footer-main"><a class="footer-brand" href="#top">Samarth Sharma<span>.</span></a>
+      <p>Java Full Stack Developer · MCA Student<br>Learning, building, and getting better at the work.</p><a
+        class="back-top" href="#top">Back to top ↑</a>
     </div>
-    <button class="back-to-top" id="backToTop" aria-label="Back to top"><i class="bi bi-chevron-up"></i></button>
+    <div class="footer-bottom"><span>© 2026 Samarth Ganesh Sharma. All rights reserved.</span><span>DESIGNED WITH
+        INTENTION · BUILT WITH HTML, CSS & JS</span></div>
   </footer>
-
+  <button class="back-to-top" id="backToTop" aria-label="Back to top"><i class="bi bi-arrow-up"></i></button>
   <script src="script.js"></script>
 </body>
 
