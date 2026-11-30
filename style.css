@@ -393,28 +393,85 @@ button {
   display: none
 }
 
+/* ========================================
+   CONTINUOUS NEWS-STYLE PORTFOLIO TICKER
+   ======================================== */
+
 .ticker {
+  width: 100%;
   overflow: hidden;
+  position: relative;
   background: var(--ink);
   color: var(--paper);
-  white-space: nowrap
+  white-space: nowrap;
 }
 
 .ticker-track {
   display: flex;
-  align-items: center;
-  justify-content: space-around;
-  gap: 28px;
-  padding: 14px 20px;
-  min-width: 1000px;
-  font: 10px var(--mono);
-  letter-spacing: .13em
+  flex-wrap: nowrap;
+  width: max-content;
+  gap: 0;
+  padding: 0;
+  animation: ticker-scroll var(--ticker-duration, 20s) linear infinite;
+  will-change: transform;
 }
 
-.ticker b {
+.ticker-group {
+  display: flex;
+  flex: 0 0 auto;
+  flex-wrap: nowrap;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 28px;
+  padding: 14px 24px;
+  box-sizing: border-box;
+  white-space: nowrap;
+}
+
+.ticker-group span,
+.ticker-group b {
+  flex: 0 0 auto;
+}
+
+.ticker-group span {
+  font: 10px var(--mono);
+  letter-spacing: .13em;
+}
+
+.ticker-group b {
   color: #d57b61;
   font-size: 16px;
-  font-weight: 400
+  font-weight: 400;
+}
+
+/* Move exactly one complete sequence per cycle */
+@keyframes ticker-scroll {
+  from {
+    transform: translate3d(0, 0, 0);
+  }
+
+  to {
+    transform: translate3d(calc(-1 * var(--ticker-distance, 0px)),
+        0,
+        0);
+  }
+}
+
+/* Pause on hover */
+.ticker:hover .ticker-track {
+  animation-play-state: paused;
+}
+
+/* Mobile ticker */
+@media (max-width: 760px) {
+  .ticker-group {
+    gap: 20px;
+    padding: 12px 18px;
+  }
+
+  .ticker-group span {
+    font-size: 9px;
+  }
 }
 
 section[id] {
@@ -1474,7 +1531,11 @@ section[id] {
   }
 
   .topbar {
-    padding-inline: 22px
+    padding-inline: 22px;
+    position: sticky;
+    top: 0;
+    z-index: 2001;
+    isolation: isolate;
   }
 
   .brand {
@@ -1512,20 +1573,39 @@ section[id] {
 
   .navigation {
     position: fixed;
-    inset: var(--nav-h) 0 0;
+    top: var(--nav-h);
+    right: 0;
+    bottom: 0;
+    left: 0;
+
+    width: 100%;
+    height: calc(100vh - var(--nav-h));
+    height: calc(100dvh - var(--nav-h));
+
+    padding: 22px;
+    overflow-y: auto;
+    overscroll-behavior: contain;
+
     background: var(--paper);
-    z-index: 1001;
+    z-index: 2002;
+    isolation: isolate;
+
     visibility: hidden;
     opacity: 0;
+    pointer-events: none;
     transform: translateY(-8px);
-    transition: opacity .2s, transform .2s, visibility .2s;
-    padding: 22px
+
+    transition:
+      opacity 0.2s ease,
+      transform 0.2s ease,
+      visibility 0.2s ease;
   }
 
   .navigation.open {
     visibility: visible;
     opacity: 1;
-    transform: none
+    pointer-events: auto;
+    transform: translateY(0);
   }
 
   .navigation ul {
@@ -1643,11 +1723,14 @@ section[id] {
     padding-top: 14px
   }
 
-  .ticker-track {
-    justify-content: flex-start;
-    gap: 22px;
-    padding-block: 12px;
-    font-size: 9px
+  /* Keep ticker moving continuously on mobile */
+  .ticker-group {
+    gap: 20px;
+    padding: 12px 18px;
+  }
+
+  .ticker-group span {
+    font-size: 9px;
   }
 
   .about-section,
@@ -1938,6 +2021,11 @@ section[id] {
     animation-duration: .01ms !important;
     animation-iteration-count: 1 !important;
     transition-duration: .01ms !important
+  }
+
+  .ticker-track {
+    animation: none !important;
+    transform: none !important
   }
 
   .js-reveal {
